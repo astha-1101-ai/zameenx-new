@@ -1,0 +1,9 @@
+khasra_no,village,tehsil,district,owner,area_sqft,land_type,mutation_status,litigation,mortgage,heirs,lat,lon
+101,Kulpahar,Kulpahar,Mahoba,Ramesh Kumar,2700,Residential,Completed,No,No,1,25.3201,79.6402
+102,Kulpahar,Kulpahar,Mahoba,Sunita Devi,1800,Residential,Pending,No,No,1,25.3215,79.6431
+103,Rampur,Charkhari,Mahoba,Mohan Lal,5400,Agricultural,Completed,Yes,No,3,25.3302,79.6520
+104,Rampur,Charkhari,Mahoba,Geeta Verma,3600,Agricultural,Completed,No,Yes,2,25.3340,79.6555
+105,Chhatarpur Road,Chhatarpur,Chhatarpur,Anil Yadav,2250,Residential,Completed,No,No,1,25.3150,79.6350
+106,Banda Naka,Banda,Banda,Shyam Singh,4500,Commercial,Pending,Yes,Yes,4,25.3098,79.6288
+107,Kulpahar,Kulpahar,Mahoba,Pooja Sharma,1500,Residential,Completed,No,No,2,25.3225,79.6380
+108,Rampur,Charkhari,Mahoba,Dinesh Patel,7200,Agricultural,Pending,No,No,3,25.3375,79.6490
